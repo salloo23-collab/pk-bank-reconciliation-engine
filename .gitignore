@@ -1,0 +1,10 @@
+runs*/
+demo_runs/
+data_real/
+runs_real/
+logs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.xlsx
+*.pdf
